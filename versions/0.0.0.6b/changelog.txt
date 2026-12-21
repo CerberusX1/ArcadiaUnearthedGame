@@ -1,0 +1,8 @@
+## Alpha V0.0.0.6b (2026-12-17)
+
+- New Arcadia launcher: install once, and it keeps the game and itself up to date.
+- The launcher checks that your PC has what the game needs (64-bit Windows 10/11, DirectX 12, Visual C++ runtime) and installs what is missing.
+- The game only starts when you press Play.
+- First start: the launcher tests your PC and sets the graphics for it. Change them any time under Options in the launcher (or in the game under Options > Graphics).
+- The graphics screen that opened before the game is gone; everything it had is now in the launcher's Options.
+- "What's new" in the launcher shows the changes of the latest update.

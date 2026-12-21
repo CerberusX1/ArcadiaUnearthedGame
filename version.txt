@@ -1,0 +1,4 @@
+0.0.0.6b
+versions/0.0.0.6b/manifest.txt
+versions/0.0.0.6b/changelog.txt
+202612211508 https://github.com/CerberusX1/ArcadiaUnearthedGame/releases/download/launcher/ArcadiaUnearthedSetup_V2.0.0.exe b2c13b3a664ff7a0c6a008a39558bce01d955726aa9912472f14335f9afd2b1f 2.0.0
