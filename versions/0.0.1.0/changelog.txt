@@ -1,0 +1,16 @@
+## Beta V0.0.1.0 (2026-12-25)
+
+- Arcadia Unearthed is in BETA now! Thank you to everyone who played, tested and reported during the alpha.
+- A whole new place to explore, level 7: The Thornveil Wilds! An old autumn forest behind a wall of thorns, with wooden bridges over a brook, a pond to fish in and the empty village of the Brannoc. Deer, foxes and crows live between the trees. Finish the island to get there, or pick it in the level select.
+- Under the oldest hill of the forest lies the Lantern Hall. Its door has a puzzle of its own, and behind it waits the great stag Harrowen.
+- The forest has its own story with five notes and six objects, three new hidden puzzles, a hidden temple, two new treasures and its own reward digger: the Briarback Ripper.
+- Maud Underbriar, a badger who keeps a tidy stall and a warm kettle, tells you about the forest and has missions for you.
+- Someone lives on the island now: Bosco Saltusk, an old elephant and harbor keeper who never forgets a story. Bosco sits at a stall in front of the tent, tells you the tale of Captain Varrow and the Gull's Wager, and has missions for the island, like the characters on the other levels.
+- Every character talks now! Griff, Lexi, Sky, Vexa, Kirra, Bosco and Maud speak their whole story, all of their missions and their answers out loud, each with their own voice.
+- Vexa has a voice for the first time, and Kirra now tells the whole story instead of only the beginning.
+- Only the answers that tell you a distance and a direction are still text, because they change with where you are.
+- All new music: the main menu and all seven levels have their own new track, and the trailer at the start plays to the new music too.
+- More than fifty new sounds: machines, menus, the laptop, the camp, the weather, water, day and night in the mountains and in the snow.
+- New slider in Options, Audio: Music Bass. The middle (100 %) is the music as it was made. Turn it down if your speakers are small and rattle, or up to 200 % if you want more. It changes only the music.
+- Every page in Options (Gameplay, Audio, Graphics, Controls) has a "Reset to default" button at the bottom. It resets only that page and asks for a second press first.
+- The laptop has a completely new screen. It is much bigger, shows a picture of the level you are on, and every machine, upgrade and tent item has its own picture. The programs are on the left, so you can switch without going back to the desktop, and whatever you point at is shown large with everything about it. Bars show how far each upgrade is. Prices and upgrades are the same as before.
