@@ -1,0 +1,16 @@
+## Beta V0.0.1.1d (2026-12-25)
+
+- The map no longer locks you out. Clicks used to go to the game behind it, and after that no key worked any more. Esc, M and right click close it now, also after switching to another window.
+- The map has a new look: icons for everything, names that do not cover each other, and a panel that lists what is on the map, nearest first, with distance and direction. Click a line to go there on the map.
+- Zoom on the map: mouse wheel, + and - buttons, a zoom bar, or LB and RB on a controller. A button brings you back to where you are.
+- Measuring is simple now: press R (controller: X) and point at a place to see how far it is from you. Click once to set another start and once more for the end.
+- Digging machines can be heard when they work on stone, for every player.
+- Work lights switch themselves on in the evening and off in the morning. Hold E at a light to change it to always on, off or automatic.
+- Drowned Reach: the signal lamp puzzle is gone. In its place is a new one, the model harbour.
+- Co-op with shared money: every player can use every fish tank, no matter who placed it. With own money a tank still belongs to the player who placed it.
+- Snow level: picking something up no longer puts a snowball in your hands as well.
+- Snow level: ice behaves like ice. Walk or run up an icy bank and your feet slip and you slide back down. Crouch and go slowly for a better grip. Run down it and you pick up a lot of speed and glide on over the snow below. The ice looks like ice now, too.
+- Snow level: the snow on the roofs no longer comes through the ceilings.
+- Digging machines: more reach makes the dig area wider as well as longer, and the outline you see when placing a machine shows the area it really works.
+- Special diggers: each upgrade level costs clearly more than the one before.
+- Controller: D-pad left and right go through the tools, D-pad up opens the map. D-pad down does nothing for now. Holding D-pad up still calls to a friend, and LT still opens the map.
