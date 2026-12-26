@@ -1,0 +1,11 @@
+## Beta V0.0.1.1f (2026-12-26)
+
+- Dustfall Temple has new models almost everywhere: the sandstone cliffs, arches and boulders, the ruins and the old village, the forecourt with its pillars and the broken god, the roads, pots and jars.
+- Inside the buried temple: new doors with a golden sun, dials, clue tablets, braziers, torches and altars, and rooms with things the people of Aurelia left behind.
+- The four digging machines of the camp are new models, and the Dawnbreaker is a beast of its own now: a great scarab.
+- Everything you can dig up and sell was made anew: coins, gems, rings, goblets, the strongbox, paintings and more.
+- The gatehouse and the long stairs down into the dig site are built of worn, separate blocks now.
+- New grasses, reeds, shrubs and agaves, and better scarabs and scorpions.
+- The four gifts for the altars and the two lenses of the temples are new pieces, and the pyramids have real worn stone.
+- Tent shop: a new field cot, a quilted sleeping bag and two hand-woven rugs.
+- Fixed: the gold notch on the clue tablets was mirrored. It now counts from the left, like the dials at the temple doors.
