@@ -1,0 +1,10 @@
+## Beta V0.0.1.1e (2026-12-25)
+
+- The great temple doors on Deepcarved Halls, Frostbound Archive, the island, the forest and the swamp can be opened again. Each of them waited for a note that lies behind the door itself. They only wait for the notes outside now.
+- The goal for finding notes counts only the ones you can reach before the door, and the notebook tells you when a door still waits for notes. Once all hidden puzzles are solved, the great door stands at the top of the notebook.
+- The hand wheels of the wheels and flames puzzle spin upright instead of tipping over.
+- The Hollowtide Grotto, The Thornveil Wilds and Mirelight Fen have their own side goals now: hidden puzzles and temples, places to visit, fish to catch, animals to photograph, machines and upgrades. The first three levels got their hidden temple as a side goal too.
+- Gems, jewellery and paintings can be found on the island and in the swamp, so every mission on the message board can be done there.
+- The thorn arch in front of the tent in The Thornveil Wilds is trimmed: you can walk through with nothing in your face.
+- The thin gap around the dig site in The Thornveil Wilds is closed; the sky no longer shows through.
+- The edge of Mirelight Fen lies inside the trees now, so you no longer walk out to where the swamp gets empty.
