@@ -1,7 +1,7 @@
-0.0.2.0a
-versions/0.0.2.0a/manifest.txt
-versions/0.0.2.0a/changelog.txt
+0.0.2.0b
+versions/0.0.2.0b/manifest.txt
+versions/0.0.2.0b/changelog.txt
 202612302300 https://github.com/CerberusX1/ArcadiaUnearthedGame/releases/download/launcher/ArcadiaUnearthedSetup_V2.1.0.exe dd83e6f9ede144c6e0cda23b0b8e6999b33b38f737a94e5672a1aaa4b1583ae9 2.1.0
-LINUX 0.0.2.0a versions/0.0.2.0a/manifest_linux.txt versions/0.0.2.0a/changelog.txt
+LINUX 0.0.2.0b versions/0.0.2.0b/manifest_linux.txt versions/0.0.2.0b/changelog.txt
 202612302301 https://github.com/CerberusX1/ArcadiaUnearthedGame/releases/download/launcher/ArcadiaLauncher_Linux_V2.1.0 2a9c3bedf2a139eb242a83c047ac1d579ea7cba27ea7f3203a7cfb5378ab98dc 2.1.0
 REPAIR 1.1.0 https://github.com/CerberusX1/ArcadiaUnearthedGame/releases/download/launcher/ArcadiaRepair_V1.1.0.exe cf884a7bbd28aa8620d57b9ebcef91c1d8e3283154c9274296f40b9c18e5525b

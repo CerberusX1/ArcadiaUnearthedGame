@@ -1,0 +1,3 @@
+## Beta V0.0.2.0b (2026-12-30)
+
+- Fixed: in the laptop's Wardrobe your character's arms could go through the body when you had a tool in your hand. The character now stands relaxed with empty hands while you choose your look.
